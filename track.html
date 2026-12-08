@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Track Complaint | EcoTrack</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">E</span><span>EcoTrack<small>LOCAL WASTE SERVICES</small></span></a><nav class="nav-links"><a href="index.html">Home</a><a href="schedule.html">Schedules</a><a href="segregation.html">Waste guide</a><a href="complaint.html">Report issue</a><a class="active" href="track.html">Track complaint</a></nav><div class="header-actions" id="headerAccount"></div><button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button></header>
+<main class="container page-main">
+  <div class="page-heading"><div><span class="eyebrow">STAY INFORMED</span><h1>Track your complaint</h1><p>Enter the reference ID you received when submitting your report.</p></div><span class="page-icon">⌕</span></div>
+  <section class="track-search panel"><form id="trackForm"><label for="trackId">Complaint reference ID</label><div class="search-row"><input id="trackId" type="text" placeholder="e.g. ECO-ABC123" required><button class="button button-primary" type="submit">Find complaint</button></div></form><p class="form-message" id="trackMessage" aria-live="polite"></p></section>
+  <section id="trackResult" class="panel track-result hidden"></section>
+  <div class="notice-box"><span class="notice-symbol">ⓘ</span><p>In this academic prototype, complaint records are stored in the current browser. Use the same browser in which the report was submitted.</p></div>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">E</span><span>EcoTrack<small>LOCAL WASTE SERVICES</small></span></a><span>© 2026 EcoTrack · Academic demonstration prototype</span></div></footer><script src="js/app.js"></script>
+</body></html>
