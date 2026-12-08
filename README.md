@@ -1,3 +1,4 @@
+HEAD
 # EcoTrack — Local Waste Collection Tracker
 
 A responsive, frontend-only academic demonstration prototype for local waste collection information.
@@ -27,3 +28,6 @@ Open `index.html` in a modern browser. For a more consistent local development e
 This is an academic frontend prototype. Data is stored in the browser's LocalStorage and is not shared across devices or browsers. The administrator credentials and role checks are client-side demonstration logic, not secure production authentication. Do not use real personal information or real service records.
 
 The four neighbourhoods and all collection schedules are fictional sample data.
+
+# Local-Waste-Collection-Tracker
+A web-based waste management platform that provides local collection schedules, waste segregation guidance, complaint reporting and tracking, with separate resident and administrator portals.
